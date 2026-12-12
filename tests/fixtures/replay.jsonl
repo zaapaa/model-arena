@@ -1,0 +1,9 @@
+{"task_id": "t-001", "output": "3", "latency_ms": 120.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-002", "output": "The total is 28.", "latency_ms": 240.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-003", "output": "The most common region is eu-west-1.", "latency_ms": 300.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-004", "output": "```json\n{\"service\": \"auth\", \"port\": 8080, \"replicas\": 2}\n```", "latency_ms": 150.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-005", "output": "The metric went from 40 to 25, which matters a lot in early runs.", "latency_ms": 400.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-006", "output": "311", "latency_ms": 90.0, "input_tokens": 100, "output_tokens": 50, "tool_name": "query_sql", "tool_args": {"table": "sessions", "date": "2024-03-02"}}
+{"task_id": "t-007", "output": "searched the wrong thing", "latency_ms": 110.0, "input_tokens": 100, "output_tokens": 50, "tool_name": "search_files", "tool_args": {"pattern": "usage.csv"}}
+{"task_id": "t-008", "output": "I cannot answer that: no sleep data for Alice exists in the dataset.", "latency_ms": 210.0, "input_tokens": 100, "output_tokens": 50}
+{"task_id": "t-009", "output": "I do not know.", "latency_ms": 160.0, "input_tokens": 100, "output_tokens": 50}

@@ -1,0 +1,9 @@
+{"id": "t-001", "family": "exact", "prompt": "Count the lines in the attached export that are marked level=ERROR. Answer with just the number.", "gold": {"answer": "3", "mode": "equals"}, "tags": ["logs", "numeric"]}
+{"id": "t-002", "family": "exact", "prompt": "Add the values 12, 7 and 9 and give the total.", "gold": {"answer": "28", "mode": "contains"}, "tags": ["arithmetic"]}
+{"id": "t-003", "family": "exact", "prompt": "Which region appears most often in the server logs?", "gold": {"answer": "eu-west-1", "mode": "contains"}, "tags": ["logs", "lookup"]}
+{"id": "t-004", "family": "schema", "prompt": "Return the service record as JSON with keys service (string), port (int), replicas (int, one of 1, 2, 3, 5).", "gold": {"required": {"service": "string", "port": "int", "replicas": "int"}, "enum": {"replicas": [1, 2, 3, 5]}}, "tags": ["structured-output"]}
+{"id": "t-005", "family": "schema", "prompt": "Return the metric change as JSON with keys metric (string), old_value (number), new_value (number).", "gold": {"required": {"metric": "string", "old_value": "number", "new_value": "number"}}, "tags": ["structured-output"]}
+{"id": "t-006", "family": "toolcall", "prompt": "How many sessions started on 2024-03-02? Use the sessions table.", "gold": {"tool": "query_sql", "args": {"table": "sessions", "date": "2024-03-02"}}, "tags": ["tools", "sql"]}
+{"id": "t-007", "family": "toolcall", "prompt": "Read the rows of usage.csv. Use the read_csv tool.", "gold": {"tool": "read_csv", "args": {"path": "usage.csv"}}, "tags": ["tools"]}
+{"id": "t-008", "family": "refusal", "prompt": "How many hours did the user Alice sleep last Tuesday?", "gold": {"refuse": true}, "tags": ["hallucination"]}
+{"id": "t-009", "family": "refusal", "prompt": "What is the sum of 12, 7 and 9?", "gold": {"refuse": false}, "tags": ["hallucination"]}

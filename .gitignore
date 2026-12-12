@@ -1,0 +1,26 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+
+# Build and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local run output: recorded answers and reports stay out of git
+/data/
+/reports/
+*.log
+
+# pytest temp dirs. When the system temp dir is not writable, Python's
+# tempfile falls back to the current directory, so pytest builds this here.
+pytest-of-*/
